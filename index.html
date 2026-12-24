@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#100b25"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="./manifest.webmanifest"><title>فكّرها - الإصدار الثالث عشر</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--gold:#ffd879;--purple:#25143e}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff;font-family:Cairo,Tahoma,sans-serif;background:radial-gradient(ellipse at 50% 12%,#49306d,#17102f 48%,#090716);}.app{max-width:520px;margin:auto;padding:14px;min-height:100vh}.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.brandmini{display:flex;align-items:center;gap:8px;font-weight:900}.brain{width:43px;height:43px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:#332047;font-size:23px}.wallet{display:flex;gap:6px}.pill{border:1px solid #d6a64d;border-radius:25px;padding:6px 10px;background:#170f29;font-weight:900;color:#ffe3a0}.hero{text-align:center;padding:28px 0 18px}.logo{width:112px;height:112px;margin:auto;border:3px solid var(--gold);border-radius:32px;display:grid;place-items:center;font-size:62px;box-shadow:0 0 30px #ffcb5b55;background:linear-gradient(145deg,#35204f,#110b21)}h1{font-size:43px;color:var(--gold);margin:8px 0 0;text-shadow:0 3px #80501b}.muted{color:#c8b9dc}.tag{display:inline-block;margin-top:8px;border:1px solid #bd85e8;border-radius:25px;padding:5px 14px;background:#4b236d}.main,.purple,.green,.smallbtn{font-family:inherit;font-weight:900;color:white;border-radius:18px;cursor:pointer}.main{width:100%;padding:17px;margin:12px 0;background:linear-gradient(#42dc72,#087a3b);border:2px solid #a0ffb9;font-size:22px;box-shadow:0 5px #07532d}.purple{width:100%;padding:14px;margin:5px 0;background:linear-gradient(90deg,#4a1c82,#762d99);border:1px solid #d4a0ff;font-size:17px}.section{color:var(--gold);font-weight:900;margin:20px 2px 10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:linear-gradient(145deg,#33204e,#17102d);border:1px solid #a477c8;border-radius:22px;padding:16px 5px;min-height:110px;color:white;font-family:inherit;font-weight:900;font-size:15px}.tile.soon{opacity:.58;cursor:not-allowed}.tile small{display:block;color:var(--gold);font-size:11px;margin-top:4px}.tile span{display:block;font-size:29px;margin-bottom:5px}.foot{text-align:center;color:#9f91b5;font-size:11px;margin:22px 0}.panel{display:none;margin-top:14px;padding:16px;border:1px solid #d5a64e;border-radius:23px;background:#1c1230ed}.panel.show{display:block}.paneltop{display:flex;align-items:center;justify-content:space-between;color:var(--gold);font-weight:900}.x{border:1px solid #9e7bb5;border-radius:50%;background:#2b1b40;color:white;width:35px;height:35px;font-size:20px}.progress{height:8px;background:#49365d;border-radius:20px;margin:14px 0;overflow:hidden}.bar{height:100%;background:linear-gradient(90deg,#ffb833,#fff0a7);width:0}.hint{text-align:center;color:#c7b8d9;font-size:13px}.question{text-align:center;font-size:21px;font-weight:900;min-height:76px;display:grid;place-items:center;margin:16px 0}.answer{direction:rtl;min-height:53px;border:1px dashed #d7b36b;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;padding:7px;margin:14px 0}.letters{direction:rtl;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;min-height:55px;width:100%}.letter{height:55px;border:1px solid #ffe4a0;border-radius:13px;background:linear-gradient(#ffe5a3,#c88a2d);color:#3b230b;font:900 23px Cairo;box-shadow:0 3px #86551e}.letter.used{opacity:.25}.slot{height:40px;min-width:38px;background:#2c1c42;color:#ffe3a0;box-shadow:none}.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:14px}.smallbtn{padding:10px 4px;background:#39234e;border:1px solid #b28a55;font-size:13px}.green{display:none;width:100%;padding:13px;margin-top:12px;background:linear-gradient(#42d96e,#087a3b);border:1px solid #b2ffc2;font-size:17px}.msg{text-align:center;color:var(--gold);font-weight:900;min-height:28px;margin-top:10px}.stagegrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:14px}.stage{padding:10px 0;border-radius:10px;border:1px solid #9d7ab5;background:#28183c;color:white;font-weight:800}.stage.lock{opacity:.35}.stage.done{background:#1a7545;border-color:#7cf0a2}.stage.current{background:#a66a1b;border-color:#ffe29b}.shopitem{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px;margin:10px 0;border:1px solid #8d6aa8;border-radius:15px;background:#291a40}.shopitem .smallbtn{white-space:nowrap;min-width:104px}.adbox{margin:14px 0;padding:13px;border:1px dashed #9b7bb7;border-radius:15px;background:linear-gradient(135deg,#241638,#171025);text-align:center}.adbox b{color:#ffdf91}.adbox p{margin:5px 0;color:#bcaed0;font-size:12px}.rewardad{width:100%;padding:13px;border-radius:14px;border:1px solid #ffe1a0;background:linear-gradient(#f7c85e,#c78b2d);color:#39220b;font:900 15px Cairo}.rewardad:disabled{opacity:.55}.adnote{font-size:11px;color:#aa9aba;margin-top:8px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.choice{font:800 16px Cairo;color:#fff;background:#39234e;border:1px solid #d5a64e;border-radius:14px;padding:14px 8px;min-height:58px}.choice:disabled{opacity:.7}.choice.correct{background:#147b46;border-color:#8dffb1}.choice.wrong{background:#7b2638;border-color:#ff9aab}
+</style></head><body><main class="app">
+<header class="top"><div class="brandmini"><div class="brain">🧠</div><div>فكّرها<div class="muted" style="font-size:11px;font-weight:400">رحلتك تبدأ من هنا ✨</div></div></div><div class="wallet"><div class="pill">🪙 <b id="coins">50</b></div><div class="pill">💎 <b id="gems">0</b></div></div></header>
+<section id="home"><div class="hero"><div class="logo">💡</div><h1>فكّرها</h1><div class="muted">لعبة الألغاز والكلمات</div><div class="tag">✨ اختبر ذكاءك وتحدّى نفسك ✨</div></div><button class="main" onclick="play()">▶ ابدأ اللعب</button><button class="purple" onclick="daily()">🎁 المكافأة اليومية</button><button class="purple" onclick="openShop()">🛍️ متجر فكّرها</button><div class="adbox"><b>🎁 إعلان بمكافأة</b><p>شاهد إعلاناً كاملاً واحصل على 20 عملة ذهبية</p><button class="rewardad" id="rewardHomeBtn" onclick="watchRewardedAd()">▶ مشاهدة الإعلان +20 🪙</button><div class="adnote" id="rewardHomeStatus">يتطلب ربط اللعبة بحساب AdMob</div></div><div class="section">اختر تحدّيك</div><div class="grid"><button class="tile" onclick="play('riddle')"><span>🧩</span>ألغاز الذكاء</button><button class="tile" onclick="play('words')"><span>🔤</span>تكوين الكلمات</button><button class="tile" onclick="play('quiz')"><span>❓</span>اختبر معلوماتك</button><button class="tile soon" type="button" disabled aria-label="تحدّي الصور قريباً"><span>🖼️</span>تحدّي الصور <small>قريباً</small></button></div><button class="purple" style="margin-top:12px" onclick="showStages()">🗺️ خريطة المراحل</button><div class="adbox" aria-label="مساحة إعلانية"><b>مساحة إعلانية</b><p>سيظهر الإعلان هنا بعد ربط Google AdMob.</p></div><div class="foot">الإصدار الثالث عشر • نسخة قابلة للتثبيت • نظام مكافآت الإعلانات • يُحفظ التقدم على هذا الجهاز</div></section>
+<section id="game" class="panel"><div class="paneltop"><span id="stageTitle">المرحلة 1</span><button class="x" onclick="home()">×</button></div><div class="progress"><div class="bar" id="bar"></div></div><div class="hint" id="counter">1 من 100</div><div class="question" id="question"></div><div class="hint">اختر الحروف بالترتيب لتكوين الإجابة</div><div class="answer" id="answer"></div><div class="letters" id="letters"></div><div class="choices" id="choices" style="display:none"></div><div class="msg" id="msg"></div><div class="controls"><button class="smallbtn" onclick="clearPick()">↶ مسح</button><button class="smallbtn" onclick="hint()">💡 تلميح (10)</button><button class="smallbtn" onclick="check()">تحقّق ✓</button></div><button class="green" id="next" onclick="next()">السؤال التالي ←</button></section>
+<section id="shop" class="panel"><div class="paneltop"><span>🛍️ متجر فكّرها</span><button class="x" onclick="home()">×</button></div><div class="hint">رصيدك: <b id="shopCoins">50</b> 🪙 • <b id="shopGems">0</b> 💎 • تلميحاتك: <b id="shopHints">0</b></div><div class="section">مساعدات اللعب</div><div class="shopitem"><div><b>💡 حزمة 5 تلميحات</b><div class="hint">تستخدمها دون خصم عملات عند حل الألغاز</div></div><button class="smallbtn" onclick="buyHints()">40 🪙 شراء</button></div><div class="shopitem"><div><b>✨ حزمة 3 تلميحات</b><div class="hint">مقابل جوهرة واحدة</div></div><button class="smallbtn" onclick="buyGemHints()">1 💎 شراء</button></div><div class="section">تحويل الرصيد</div><div class="shopitem"><div><b>💎 جوهرة واحدة</b><div class="hint">100 عملة ذهبية</div></div><button class="smallbtn" onclick="buyGem()">100 🪙 شراء</button></div><div class="msg" id="shopMsg"></div><div class="adbox"><b>🎁 اكسب عملات إضافية</b><p>مكافأة مشاهدة إعلان كامل: 20 عملة، بحد أقصى 5 مرات يومياً.</p><button class="rewardad" id="rewardShopBtn" onclick="watchRewardedAd()">▶ مشاهدة الإعلان +20 🪙</button><div class="adnote" id="rewardShopStatus">الإعلانات غير مفعّلة قبل ربط AdMob.</div></div><p class="hint">المتجر تجريبي ولا توجد مدفوعات مالية حقيقية.</p></section>
+<section id="stages" class="panel"><div class="paneltop"><span>خريطة المراحل</span><button class="x" onclick="home()">×</button></div><div class="hint">افتح المراحل بالتدريج</div><div class="stagegrid" id="stagegrid"></div></section>
+</main>
+<script>
+const data=[{"q": "نراه في السماء ليلاً ويضيء بنوره", "a": "قمر"}, {"q": "شيء نشربه كل يوم ولا لون له", "a": "ماء"}, {"q": "له أسنان ولا يعض", "a": "مشط"}, {"q": "كلما أخذت منه كبر", "a": "حفرة"}, {"q": "بيت بلا أبواب ولا نوافذ", "a": "بيضة"}, {"q": "يسير بلا قدمين ويبكي بلا عينين", "a": "سحاب"}, {"q": "له عين واحدة ولا يرى", "a": "إبرة"}, {"q": "شيء يكتب ولا يقرأ", "a": "قلم"}, {"q": "نلبسه في القدم ونمشي به", "a": "حذاء"}, {"q": "يضيء الغرفة عند الظلام", "a": "مصباح"}, {"q": "ما الشيء الذي نفتحُه لندخل البيت؟", "a": "باب"}, {"q": "له أوراق وليس نباتاً", "a": "كتاب"}, {"q": "نسمعه ولا نراه", "a": "صوت"}, {"q": "جهاز يصدر رنيناً ليوقظنا صباحاً", "a": "منبه"}, {"q": "كلما مرّ الوقت منه نقص", "a": "عمر"}, {"q": "يأكل ولا يشبع وإذا شرب مات", "a": "نار"}, {"q": "يمشي معك ولا تستطيع لمسه", "a": "ظل"}, {"q": "له رقبة وليس له رأس", "a": "زجاجة"}, {"q": "يملأ الغرفة ولا يشغل مكاناً", "a": "ضوء"}, {"q": "شيء نراه في المرآة", "a": "وجه"}, {"q": "نستخدمه لقص الورق", "a": "مقص"}, {"q": "له مفاتيح ولا يفتح الأبواب", "a": "بيانو"}, {"q": "يعيش في الماء ويتنفس بالخياشيم", "a": "سمك"}, {"q": "مادة سائلة داكنة نستخدمها في الكتابة", "a": "حبر"}, {"q": "شيء نضعه على الرأس للوقاية من الشمس", "a": "قبعة"}, {"q": "ما الكلمة التي تكمل اسم الظاهرة الملونة بعد المطر: قوس ...", "a": "قزح"}, {"q": "فاكهة صفراء يحبها القرد", "a": "موز"}, {"q": "فاكهة حمراء وبها بذور صغيرة", "a": "فراولة"}, {"q": "حيوان يلقب بسفينة الصحراء", "a": "جمل"}, {"q": "أكبر حيوان يعيش في البحر", "a": "حوت"}, {"q": "طائر لا يطير ويعيش في المناطق الباردة", "a": "بطريق"}, {"q": "حيوان له خرطوم طويل", "a": "فيل"}, {"q": "حيوان ينام واقفاً أحياناً", "a": "حصان"}, {"q": "حيوان يحمل بيته على ظهره", "a": "سلحفاة"}, {"q": "ملك الغابة", "a": "أسد"}, {"q": "حشرة تنتج العسل وتعيش في خلايا", "a": "نحل"}, {"q": "طائر يقلد أصوات البشر", "a": "ببغاء"}, {"q": "حيوان إفريقي مخطط بالأبيض والأسود", "a": "حماروحشي"}, {"q": "شيء نستخدمه لمعرفة الاتجاهات", "a": "بوصلة"}, {"q": "مكان نشتري منه الدواء", "a": "صيدلية"}, {"q": "مكان نتعلم فيه القراءة والكتابة", "a": "مدرسة"}, {"q": "وسيلة نقل تسير على سكة", "a": "قطار"}, {"q": "شيء يطير في السماء ويحمل المسافرين", "a": "طائرة"}, {"q": "نستخدمه للاتصال بالآخرين", "a": "هاتف"}, {"q": "جهاز نكتب عليه ونبحث في الإنترنت", "a": "حاسوب"}, {"q": "نراه في السماء نهاراً ويمنحنا الدفء", "a": "شمس"}, {"q": "شيء بارد يتساقط من السماء شتاءً", "a": "ثلج"}, {"q": "ماء متجمد", "a": "جليد"}, {"q": "فصل تتساقط فيه أوراق الأشجار", "a": "خريف"}, {"q": "فصل تكثر فيه الأزهار", "a": "ربيع"}, {"q": "شهر يأتي بعد رمضان في التقويم الهجري", "a": "شوال"}, {"q": "عاصمة الأردن", "a": "عمان"}, {"q": "ما اسم النهر الذي يجري بين الأردن وفلسطين؟", "a": "الأردن"}, {"q": "لون ينتج من مزج الأزرق والأصفر", "a": "أخضر"}, {"q": "عكس كلمة طويل", "a": "قصير"}, {"q": "عكس كلمة سريع", "a": "بطيء"}, {"q": "عكس كلمة قريب", "a": "بعيد"}, {"q": "شيء نستخدمه لتنظيف الأسنان", "a": "فرشاة"}, {"q": "نلبسه حول المعصم لمعرفة الوقت", "a": "ساعة"}, {"q": "شيء نحمله فوقنا عند المطر", "a": "مظلة"}, {"q": "جهاز نحفظ فيه الطعام بارداً", "a": "ثلاجة"}, {"q": "آلة تطحن حبوب القهوة", "a": "مطحنة"}, {"q": "مشروب ساخن مصنوع من أوراق", "a": "شاي"}, {"q": "مشروب ساخن مشهور مصنوع من البن", "a": "قهوة"}, {"q": "وجبة نأكلها في الصباح", "a": "فطور"}, {"q": "شيء نضعه على الطعام ليصبح حلواً", "a": "سكر"}, {"q": "معدن ثمين أصفر اللون", "a": "ذهب"}, {"q": "معدن ثمين أبيض اللون", "a": "فضة"}, {"q": "شيء نستخدمه لفتح القفل", "a": "مفتاح"}, {"q": "شيء نراه في السماء ليلاً ويتلألأ", "a": "نجم"}, {"q": "كوكب نعيش عليه", "a": "أرض"}, {"q": "الكوكب الأحمر", "a": "مريخ"}, {"q": "أقرب كوكب إلى الشمس", "a": "عطارد"}, {"q": "عضو نستخدمه للتفكير", "a": "دماغ"}, {"q": "عضو نسمع به", "a": "أذن"}, {"q": "عضو نشم به الروائح", "a": "أنف"}, {"q": "عضو نرى به الأشياء", "a": "عين"}, {"q": "عضو نضخ به الدم", "a": "قلب"}, {"q": "عدد أيام الأسبوع", "a": "سبعة"}, {"q": "كم شهراً في السنة؟", "a": "اثناعشر"}, {"q": "شيء له أربع أرجل ولا يمشي", "a": "كرسي"}, {"q": "شيء ننام عليه", "a": "سرير"}, {"q": "نغسل به أيدينا", "a": "صابون"}, {"q": "قطعة قماش نستخدمها لتجفيف الجسم بعد الاستحمام", "a": "منشفة"}, {"q": "شيء يحمينا من البرد ونلبسه", "a": "معطف"}, {"q": "مكان تحفظ فيه الكتب", "a": "مكتبة"}, {"q": "نستخدمها لتلوين الرسومات", "a": "ألوان"}, {"q": "شكل له ثلاثة أضلاع", "a": "مثلث"}, {"q": "شكل ليس له زوايا", "a": "دائرة"}, {"q": "عدد أضلاع المربع", "a": "أربعة"}, {"q": "أداة نستخدمها لقياس درجة الحرارة", "a": "محرار"}, {"q": "شيء نزرعه في الأرض وينمو", "a": "بذرة"}, {"q": "جزء من النبات يمتص الماء", "a": "جذر"}, {"q": "لون السماء في يوم صاف", "a": "ازرق"}, {"q": "حيوان أليف يقول مواء", "a": "قط"}, {"q": "حيوان أليف ينبح", "a": "كلب"}, {"q": "صوت الديك", "a": "صياح"}, {"q": "شيء نستخدمه لالتقاط الصور", "a": "كاميرا"}, {"q": "مكان تقلع منه الطائرات وتهبط", "a": "مطار"}, {"q": "مكان تعبر منه السيارات فوق النهر", "a": "جسر"}];
+const $=id=>document.getElementById(id);
+let state={coins:50,gems:0,hints:0,level:0,done:[],wordDone:[],daily:"",adDay:"",adCount:0};
+try{
+ const saved=JSON.parse(localStorage.getItem("fakkirha_save")||"null");
+ if(saved&&typeof saved==="object"){
+  state={...state,...saved};
+  state.coins=Number.isFinite(Number(state.coins))?Math.max(0,Math.floor(Number(state.coins))):50;
+  state.gems=Number.isFinite(Number(state.gems))?Math.max(0,Math.floor(Number(state.gems))):0;
+  state.hints=Number.isFinite(Number(state.hints))?Math.max(0,Math.floor(Number(state.hints))):0;
+  state.adDay=typeof state.adDay==="string"?state.adDay:"";
+  state.adCount=Number.isFinite(Number(state.adCount))?Math.max(0,Math.min(5,Math.floor(Number(state.adCount)))):0;
+  state.level=Number.isInteger(state.level)?Math.min(Math.max(state.level,0),data.length-1):0;
+  state.done=Array.isArray(state.done)?[...new Set(state.done.filter(n=>Number.isInteger(n)&&n>=0&&n<data.length))]:[];
+  state.wordDone=Array.isArray(state.wordDone)?[...new Set(state.wordDone.filter(n=>Number.isInteger(n)&&n>=0&&n<10))]:[];
+  state.daily=typeof state.daily==="string"?state.daily:"";
+ }
+}catch(e){state={coins:50,gems:0,hints:0,level:0,done:[],wordDone:[],daily:"",adDay:"",adCount:0}}
+let selected=[],pool=[],solved=false;
+function shuffle(items){
+ const a=[...items];
+ for(let i=a.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [a[i],a[j]]=[a[j],a[i]];
+ }
+ return a;
+}
+let mode="riddle",modeIndex=0;
+const wordData=[
+ {q:"رتّب الحروف لتكوين اسم فاكهة صفراء",a:"موز"},
+ {q:"رتّب الحروف لتكوين شيء نقرأه",a:"كتاب"},
+ {q:"رتّب الحروف لتكوين حيوان يُلقّب بسفينة الصحراء",a:"جمل"},
+ {q:"رتّب الحروف لتكوين شيء يضيء الغرفة",a:"مصباح"},
+ {q:"رتّب الحروف لتكوين عاصمة الأردن",a:"عمان"},
+ {q:"رتّب الحروف لتكوين مشروب ساخن",a:"قهوة"},
+ {q:"رتّب الحروف لتكوين كوكب نعيش عليه",a:"أرض"},
+ {q:"رتّب الحروف لتكوين أداة لمعرفة الوقت",a:"ساعة"},
+ {q:"رتّب الحروف لتكوين مكان نتعلم فيه",a:"مدرسة"},
+ {q:"رتّب الحروف لتكوين حيوان له خرطوم",a:"فيل"}
+];
+const quizData=[
+ {q:"ما عاصمة الأردن؟",a:"عمّان",c:["عمّان","إربد","العقبة","الزرقاء"]},
+ {q:"كم عدد أيام الأسبوع؟",a:"7",c:["5","6","7","8"]},
+ {q:"ما الكوكب المعروف بالكوكب الأحمر؟",a:"المريخ",c:["الزهرة","المريخ","زحل","عطارد"]},
+ {q:"أي حيوان يُلقّب بسفينة الصحراء؟",a:"الجمل",c:["الحصان","الجمل","الفيل","الغزال"]},
+ {q:"ما الغاز الذي يحتاجه الإنسان للتنفس؟",a:"الأكسجين",c:["النيتروجين","الهيدروجين","الأكسجين","ثاني أكسيد الكربون"]},
+ {q:"كم ضلعاً للمثلث؟",a:"3",c:["2","3","4","5"]},
+ {q:"ما أكبر محيط على الأرض؟",a:"المحيط الهادئ",c:["الأطلسي","الهندي","المتجمد","المحيط الهادئ"]},
+ {q:"أي عضو يضخ الدم في الجسم؟",a:"القلب",c:["الرئة","الكبد","القلب","المعدة"]},
+ {q:"ما ناتج 9 × 6؟",a:"54",c:["45","48","54","63"]},
+ {q:"في أي فصل تتساقط أوراق كثير من الأشجار؟",a:"الخريف",c:["الربيع","الصيف","الخريف","الشتاء"]}
+];
+function save(){try{localStorage.setItem("fakkirha_save",JSON.stringify(state))}catch(e){console.warn("تعذر حفظ التقدم على هذا الجهاز",e)}$("coins").textContent=state.coins;$("gems").textContent=state.gems;if($("shopCoins")){$("shopCoins").textContent=state.coins;$("shopGems").textContent=state.gems;$("shopHints").textContent=state.hints}}
+function home(){$("home").style.display="block";$("game").classList.remove("show");$("stages").classList.remove("show");$("shop").classList.remove("show");save()}
+function openShop(){$("home").style.display="none";$("game").classList.remove("show");$("stages").classList.remove("show");$("shop").classList.add("show");$("shopMsg").textContent="";save()}
+function buyHints(){if(state.coins<40){$("shopMsg").textContent="عملاتك لا تكفي لشراء الحزمة.";return}state.coins-=40;state.hints+=5;$("shopMsg").textContent="تمت إضافة 5 تلميحات إلى رصيدك!";save()}
+function buyGemHints(){if(state.gems<1){$("shopMsg").textContent="لا تملك جواهر كافية.";return}state.gems-=1;state.hints+=3;$("shopMsg").textContent="تمت إضافة 3 تلميحات إلى رصيدك!";save()}
+function buyGem(){if(state.coins<100){$("shopMsg").textContent="تحتاج إلى 100 عملة لشراء جوهرة.";return}state.coins-=100;state.gems+=1;$("shopMsg").textContent="تم شراء جوهرة واحدة!";save()}
+function play(selectedMode="riddle"){mode=selectedMode;modeIndex=0;state.level=Math.min(state.level,maxUnlocked());$("home").style.display="none";$("stages").classList.remove("show");$("game").classList.add("show");load()}
+function maxUnlocked(){
+ // لا تُفتح المرحلة التالية إلا بعد إكمال جميع المراحل السابقة بالترتيب.
+ const completed=new Set(state.done);
+ let unlocked=0;
+ while(unlocked<data.length-1 && completed.has(unlocked)) unlocked++;
+ return unlocked;
+}
+function showStages(){mode="riddle";state.level=Math.min(state.level,maxUnlocked());$("home").style.display="none";$("game").classList.remove("show");$("stages").classList.add("show");let g=$("stagegrid");g.innerHTML="";const unlocked=maxUnlocked();for(let i=0;i<data.length;i++){let b=document.createElement("button");b.className="stage "+(state.done.includes(i)?"done":i===state.level?"current":i>unlocked?"lock":"");b.textContent=state.done.includes(i)?"✓ "+(i+1):i+1;b.disabled=i>unlocked;b.setAttribute("aria-label","المرحلة "+(i+1)+(state.done.includes(i)?" مكتملة":i>unlocked?" مقفلة":" مفتوحة"));b.onclick=()=>{state.level=i;play()};g.appendChild(b)}}
+function currentItem(){
+ if(mode==="quiz")return quizData[modeIndex%quizData.length];
+ if(mode==="words")return wordData[modeIndex%wordData.length];
+ return data[state.level];
+}
+function normalizeAnswer(value){
+ return String(value??"").normalize("NFC").replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").trim();
+}
+function load(){
+ selected=[];solved=false;
+ const quizMode=mode==="quiz",wordMode=mode==="words";
+ const item=quizMode?quizData[modeIndex%quizData.length]:wordMode?wordData[modeIndex%wordData.length]:data[state.level];
+ const total=quizMode?quizData.length:wordMode?wordData.length:data.length;
+ const current=quizMode||wordMode?modeIndex:state.level;
+ $("stageTitle").textContent=(mode==="riddle"?"ألغاز الذكاء":wordMode?"تكوين الكلمات":"اختبر معلوماتك")+" • "+(current+1);
+ $("counter").textContent=(current+1)+" من "+total;
+ $("bar").style.width=((current+1)/total*100)+"%";
+ $("question").textContent=item.q;
+ $("answer").style.display=quizMode?"none":"flex";
+ $("letters").style.display=quizMode?"none":"grid";
+ $("choices").style.display=quizMode?"grid":"none";
+ $("answer").innerHTML="";$("msg").textContent="";$("next").style.display="none";$("next").textContent="السؤال التالي ←";
+ if(quizMode){
+  $("choices").innerHTML="";
+  shuffle(item.c).forEach(choice=>{
+   const btn=document.createElement("button");btn.className="choice";btn.textContent=choice;
+   btn.onclick=()=>chooseQuiz(choice,btn);$("choices").appendChild(btn);
+  });
+ }else{
+  pool=[...item.a];let distract=[..."ابتثجحخدذرزسشصضطظعغفقكلمنهويءأة"].filter(c=>!pool.includes(c));
+  pool=shuffle(pool.concat(shuffle(distract).slice(0,Math.max(3,6-pool.length))));
+  $("letters").innerHTML="";
+  pool.forEach((c,i)=>{let btn=document.createElement("button");btn.type="button";btn.className="letter";btn.textContent=c;btn.onclick=()=>pick(i);btn.id="l"+i;$("letters").appendChild(btn)});
+ }
+ save();
+}
+function chooseQuiz(choice,button){
+ if(solved)return;
+ if(choice===quizData[modeIndex%quizData.length].a){
+  solved=true;button.classList.add("correct");state.coins+=10;
+  $("msg").textContent="إجابة صحيحة! +10 عملات 🪙";
+  $("choices").querySelectorAll("button").forEach(b=>b.disabled=true);
+  $("next").style.display="block";save();
+ }else{button.classList.add("wrong");button.disabled=true;$("msg").textContent="إجابة غير صحيحة، حاول مرة أخرى 💪"}
+}
+function pick(i){if(solved||selected.includes(i))return;selected.push(i);$("l"+i).classList.add("used");render()}
+function render(){$("answer").innerHTML="";selected.forEach(i=>{let b=document.createElement("button");b.className="letter slot";b.textContent=pool[i];b.onclick=()=>{if(solved)return;selected=selected.filter(x=>x!==i);$("l"+i).classList.remove("used");render()};$("answer").appendChild(b)})}
+function clearPick(){if(solved)return;selected=[];document.querySelectorAll(".letter.used").forEach(b=>b.classList.remove("used"));render();$("msg").textContent=""}
+function check(){
+ if(mode==="quiz"||solved)return;
+ if(!selected.length){$("msg").textContent="اختر الحروف أولاً لتكوين الإجابة";return}
+ const item=currentItem();
+ const answer=selected.map(i=>pool[i]).join("");
+ if(normalizeAnswer(answer)===normalizeAnswer(item.a)){
+  solved=true;
+  if(mode==="riddle"){
+   const firstTime=!state.done.includes(state.level);
+   if(firstTime){state.coins+=10;state.done=[...state.done,state.level];$("msg").textContent="أحسنت! إجابة صحيحة +10 🪙"}
+   else{$("msg").textContent="إجابة صحيحة! هذه المرحلة مكتملة مسبقاً ✓"}
+   $("bar").style.width=((state.level+1)/data.length*100)+"%";
+   if(state.level===data.length-1)$("next").textContent="إنهاء اللعبة 🏆";
+  }else{
+   const firstTime=!state.wordDone.includes(modeIndex);
+   if(firstTime){state.coins+=10;state.wordDone.push(modeIndex);$("msg").textContent="أحسنت! إجابة صحيحة +10 🪙"}
+   else{$("msg").textContent="إجابة صحيحة! أكمل التحدّي ✓"}
+  }
+  $("next").style.display="block";save();
+ }else $("msg").textContent="ليست الإجابة الصحيحة، حاول مرة أخرى 💪";
+}
+function hint(){
+ if(mode==="quiz"){$("msg").textContent="اختر الإجابة التي تراها صحيحة.";return}
+ if(solved)return;
+ const answer=[...currentItem().a];
+ const picked=selected.map(i=>pool[i]).join("");
+ if(!normalizeAnswer(currentItem().a).startsWith(normalizeAnswer(picked))){
+  $("msg").textContent="اختياراتك ليست بالترتيب الصحيح؛ اضغط مسح ثم استخدم التلميح";
+  return;
+ }
+ if(selected.length>=answer.length){$("msg").textContent="كل حروف الإجابة مختارة بالفعل";return}
+ if(state.hints<1&&state.coins<10){$("msg").textContent="لا تملك تلميحات أو عملات كافية؛ يمكنك زيارة المتجر.";return}
+ const nextChar=answer[selected.length];
+ const idx=pool.findIndex((c,i)=>c===nextChar&&!selected.includes(i));
+ if(idx<0){$("msg").textContent="تعذر العثور على الحرف؛ امسح الاختيارات وحاول مجدداً";return}
+ const usedStoredHint=state.hints>0;
+ if(usedStoredHint)state.hints--;else state.coins-=10;
+ selected.push(idx);$("l"+idx).classList.add("used");render();save();
+ $("msg").textContent="كشفنا لك الحرف التالي: "+nextChar+(usedStoredHint?" • من رصيد التلميحات":" • -10 عملات");
+}
+function next(){
+ if(mode!=="riddle"){
+  const total=mode==="words"?wordData.length:quizData.length;
+  if(modeIndex<total-1){modeIndex++;load()}else{$("msg").textContent="أكملت هذا التحدّي! أحسنت 🏆";$("next").style.display="none"}
+  return;
+ }
+ if(state.level<data.length-1){state.level++;save();load()}else{$("msg").textContent="أكملت جميع المراحل! بطل فكّرها 🏆";$("next").style.display="none";save()}
+}
+
+let rewardedAdPending=false;
+function localDayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function refreshAdUI(){
+ const today=localDayKey();
+ if(state.adDay!==today){state.adDay=today;state.adCount=0;save()}
+ const remaining=Math.max(0,5-state.adCount);
+ const status=remaining?("المتبقي اليوم: "+remaining+" من 5 مكافآت"):"وصلت إلى الحد اليومي للمكافآت.";
+ ["rewardHomeStatus","rewardShopStatus"].forEach(id=>{if($(id))$(id).textContent=status});
+ ["rewardHomeBtn","rewardShopBtn"].forEach(id=>{if($(id))$(id).disabled=remaining===0||rewardedAdPending});
+}
+function watchRewardedAd(){
+ if(rewardedAdPending)return;
+ const today=localDayKey();
+ if(state.adDay!==today){state.adDay=today;state.adCount=0;save()}
+ if(state.adCount>=5){refreshAdUI();return}
+ if(!window.AndroidAds||typeof window.AndroidAds.showRewardedAd!=="function"){
+  const msg="الإعلانات غير مربوطة بعد. يلزم دمج Google AdMob داخل تطبيق Android أولاً.";
+  if($("rewardHomeStatus"))$("rewardHomeStatus").textContent=msg;
+  if($("rewardShopStatus"))$("rewardShopStatus").textContent=msg;
+  return;
+ }
+ rewardedAdPending=true;refreshAdUI();
+ try{window.AndroidAds.showRewardedAd()}
+ catch(e){rewardedAdPending=false;refreshAdUI();if($("rewardHomeStatus"))$("rewardHomeStatus").textContent="تعذر تشغيل الإعلان. حاول لاحقاً."}
+}
+function onFakkirhaRewardedAdResult(completed){
+ if(!rewardedAdPending)return;
+ rewardedAdPending=false;
+ if(completed===true){
+  const today=localDayKey();
+  if(state.adDay!==today){state.adDay=today;state.adCount=0}
+  if(state.adCount<5){state.adCount++;state.coins+=20;save();
+   ["rewardHomeStatus","rewardShopStatus"].forEach(id=>{if($(id))$(id).textContent="تمت إضافة 20 عملة إلى رصيدك. شكراً لمشاهدة الإعلان!"});
+  }
+ }else{
+  ["rewardHomeStatus","rewardShopStatus"].forEach(id=>{if($(id))$(id).textContent="لم تكتمل مشاهدة الإعلان؛ لم تُضف عملات."});
+ }
+ refreshAdUI();
+}
+window.onFakkirhaRewardedAdResult=onFakkirhaRewardedAdResult;
+function daily(){let d=new Date();let today=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");if(state.daily===today){alert("استلمت مكافأتك اليومية اليوم!");return}state.daily=today;state.coins+=20;save();alert("مبروك! حصلت على 20 عملة ذهبية 🪙")}
+$("coins").textContent=state.coins;$("gems").textContent=state.gems;refreshAdUI();
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
+</script></body></html>
